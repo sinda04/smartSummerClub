@@ -1,6 +1,19 @@
-QT       += core gui
-QT       += core sql
-greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+
+
+
+QT += core gui sql widgets charts
+#j'ajoute
+#QT += pdf
+#QT += pdfwidgets
+QT += core gui sql widgets charts printsupport
+
+
+
+
+#QT       += core gui
+#QT       += core sql
+#greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+
 
 CONFIG += c++17
 
@@ -32,3 +45,7 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 
 RESOURCES += \
     image.qrc
+
+
+
+

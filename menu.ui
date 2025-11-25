@@ -244,7 +244,7 @@ QPushButton:hover{
       <string/>
      </property>
      <property name="pixmap">
-      <pixmap>:/img/reglage.png</pixmap>
+      <pixmap resource="image.qrc">:/img/reglage.png</pixmap>
      </property>
      <property name="scaledContents">
       <bool>true</bool>
@@ -264,6 +264,8 @@ QPushButton:hover{
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
- <resources/>
+ <resources>
+  <include location="image.qrc"/>
+ </resources>
  <connections/>
 </ui>

@@ -19,9 +19,9 @@ Connection& Connection::instance()
 
 bool Connection::createConnection()
 {
-    db.setDatabaseName("app_educamp");
-    db.setUserName("smartclub");
-    db.setPassword("educamp");
+    db.setDatabaseName("houssem-bd");
+    db.setUserName("houssem");
+    db.setPassword("exokai1288");
 
     if (db.open()) {
         qDebug() << "Connexion établie ✅";
