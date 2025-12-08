@@ -9,6 +9,7 @@ Menu::Menu(QWidget *parent)
     fenetreGestion = nullptr;
 }
 
+
 Menu::~Menu()
 {
     delete ui;
