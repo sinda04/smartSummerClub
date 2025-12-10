@@ -344,6 +344,12 @@ release/moc_gestion_employe.cpp: C:/Users/zzamm/Downloads/ForgetPassword+authent
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDate \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qdatetime.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qcalendar.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QChartView \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qchartview.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QAbstractAxis \
@@ -593,6 +599,12 @@ release/moc_menu.cpp: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_a
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDate \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qdatetime.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qcalendar.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QChartView \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qchartview.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QAbstractAxis \
@@ -913,6 +925,13 @@ release/employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avan
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qdatetime.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qcalendar.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qlocale.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qiodevice.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/QSqlError \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/qsqlerror.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDebug \
@@ -956,7 +975,6 @@ release/employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avan
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qcursor.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qbitmap.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qevent.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qiodevice.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qurl.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qeventpoint.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qvector2d.h \
@@ -991,13 +1009,7 @@ release/employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avan
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qpromise.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qinputmethod.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/qguiapplication_platform.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h
+		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o release\employe.o "C:\Users\zzamm\Downloads\ForgetPassword+authentif\metier_avances\SINDAA 22\employe.cpp"
 
 release/gestion_employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances/SINDAA\ 22/gestion_employe.cpp C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances/SINDAA\ 22/gestion_employe.h \
@@ -1207,6 +1219,12 @@ release/gestion_employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/met
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDate \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qdatetime.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qcalendar.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QChartView \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qchartview.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QAbstractAxis \
@@ -1245,53 +1263,13 @@ release/gestion_employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/met
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QPieSlice \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qpieslice.h \
 		ui_gestion_employe.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/QIcon \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QApplication \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qapplication.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QDateEdit \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qdatetimeedit.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qtimezone.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qvalidator.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qregularexpression.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QFrame \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QHeaderView \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qheaderview.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qabstractitemview.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qitemselectionmodel.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qstyleoption.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qslider.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qabstractslider.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qstyle.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qtabbar.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qrubberband.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QLabel \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qlabel.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qpicture.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qtextdocument.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QLineEdit \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qlineedit.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qtextcursor.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qtextformat.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QMenuBar \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qmenubar.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qmenu.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QPushButton \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qpushbutton.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qabstractbutton.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QStackedWidget \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qstackedwidget.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QStatusBar \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qstatusbar.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QTableView \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qtableview.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QWidget \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDebug \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/QSqlRecord \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/qsqlrecord.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QRegularExpression \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qregularexpression.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/QRegularExpressionValidator \
+		C:/Qt/6.7.3/mingw_64/include/QtGui/qvalidator.h \
 		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QVBoxLayout \
 		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qboxlayout.h \
 		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qlayout.h \
@@ -1315,20 +1293,16 @@ release/gestion_employe.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/met
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qfile.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qfiledevice.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qfileinfo.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qtimezone.h \
 		C:/Qt/6.7.3/mingw_64/include/QtGui/QPageSize \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QMarginsF \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
-		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
-		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPortInfo \
 		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportinfo.h \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/QSqlError \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/qsqlerror.h \
 		C:/Qt/6.7.3/mingw_64/include/QtSql/QSqlTableModel \
-		C:/Qt/6.7.3/mingw_64/include/QtSql/qsqltablemodel.h
+		C:/Qt/6.7.3/mingw_64/include/QtSql/qsqltablemodel.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/QThread
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o release\gestion_employe.o "C:\Users\zzamm\Downloads\ForgetPassword+authentif\metier_avances\SINDAA 22\gestion_employe.cpp"
 
 release/main.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances/SINDAA\ 22/main.cpp C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances/SINDAA\ 22/gestion_employe.h \
@@ -1538,6 +1512,12 @@ release/main.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDate \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qdatetime.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qcalendar.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QChartView \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qchartview.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QAbstractAxis \
@@ -1795,6 +1775,12 @@ release/menu.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances
 		C:/Qt/6.7.3/mingw_64/include/QtCore/QDate \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qdatetime.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCore/qcalendar.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/QSerialPort \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialport.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qproperty.h \
+		C:/Qt/6.7.3/mingw_64/include/QtCore/qpropertyprivate.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qserialportglobal.h \
+		C:/Qt/6.7.3/mingw_64/include/QtSerialPort/qtserialportexports.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QChartView \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qchartview.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QAbstractAxis \
@@ -1832,23 +1818,7 @@ release/menu.o: C:/Users/zzamm/Downloads/ForgetPassword+authentif/metier_avances
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qpieseries.h \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/QPieSlice \
 		C:/Qt/6.7.3/mingw_64/include/QtCharts/qpieslice.h \
-		ui_menu.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QApplication \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qapplication.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QFrame \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QLabel \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qlabel.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qpicture.h \
-		C:/Qt/6.7.3/mingw_64/include/QtGui/qtextdocument.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QMenuBar \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qmenubar.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qmenu.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QPushButton \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qpushbutton.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qabstractbutton.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QStatusBar \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/qstatusbar.h \
-		C:/Qt/6.7.3/mingw_64/include/QtWidgets/QWidget
+		ui_menu.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o release\menu.o "C:\Users\zzamm\Downloads\ForgetPassword+authentif\metier_avances\SINDAA 22\menu.cpp"
 
 release/qrc_image.o: release/qrc_image.cpp 
